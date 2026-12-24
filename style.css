@@ -1,0 +1,97 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #202530;
+    color: #fff8dc;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ---------- Header ---------- */
+.navbar {
+    background-color: #253035;
+}
+
+.navbar-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0.75rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.brand-title {
+    margin: 0;
+    font-size: clamp(1.1rem, 4vw, 2rem);
+}
+
+/* ---------- Content ---------- */
+.products {
+    flex: 1;                 /* pushes the footer down on short pages */
+ 
+    margin: 0 auto;
+    padding: 1rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    align-content: start;
+    gap: 1.5rem;
+}
+
+.card {
+    padding: 1rem;
+    background-color: #303540;
+}
+
+/* ---------- Form & tables ---------- */
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+input,
+button {
+    padding: 0.5rem;
+    border: 0;
+    border-radius: 6px;
+    font: inherit;
+}
+
+button {
+    background-color: #3c5564;
+    color: #fff8dc;
+    cursor: pointer;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+    padding: 0.5rem 1rem;
+    background-color: #253035;
+    text-align: center;
+    font-size: 0.875rem;
+    overflow-wrap: anywhere;
+}
+
+.site-footer p {
+    margin: 0.25rem 0;
+}
+
+.site-footer a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* ---------- Tablet ---------- */
+@media (min-width: 768px) {
+    .products { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ---------- PC ---------- */
+@media (min-width: 992px) {
+    .products { grid-template-columns: repeat(3, 1fr); }
+}
